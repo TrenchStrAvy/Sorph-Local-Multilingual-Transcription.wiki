@@ -1,5 +1,3 @@
-# 🖥️ The Dashboard
-
 A small window (830 × 420) that opens when Sorph starts. You never need it to dictate; it's where you choose languages and change settings. Reopen it from the menu bar (**Open Sorph**) or by clicking Sorph in the Dock.
 
 > 👀 **Try it in your browser:** [sorph.me/app](https://sorph.me/app/) is a live preview of this window.

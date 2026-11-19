@@ -1,5 +1,3 @@
-# 🔔 No Text Field
-
 Sorph types into the text field that had focus when you pressed <kbd>Right ⌥</kbd>. Sometimes there isn't one: **Finder, the Desktop, a button, an image.**
 
 ## What happens then

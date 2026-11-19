@@ -1,5 +1,3 @@
-# 👩‍💻 Building from Source
-
 ## Run and test
 
 ```bash

@@ -1,5 +1,3 @@
-# 🧩 Muxpane Hand-off
-
 > 🚧 **Coming soon.** Muxpane isn't released yet.
 
 **Muxpane** is a small floating terminal for tmux and Claude Code. It shows every agent in your panes and reads their replies aloud. With both running, **Sorph is how you answer.**

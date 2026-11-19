@@ -23,12 +23,10 @@ Free, private dictation and translation for macOS. Hold a key, speak, release.</
 
 ## What Sorph does
 
-| | |
-|---|---|
-| 🎙️ **Dictate** | Speak in any of 99 languages; the words are typed into the field you're working in, about a second and a half behind your voice. |
-| 🌍 **Translate** | Speak one language, get text in another. Your own words appear as you speak; the translation replaces them when you let go. |
-| 🔒 **Private** | Everything runs on your Mac. No account, no API key, no cloud. Nothing you say leaves it. |
-| 🪶 **Light** | 0.8 GB to install for dictation in every language. The 2.5 GB translation model is fetched the first time you use Translate. |
+- 🎙️ **Dictate.** Speak in any of 99 languages; the words are typed into the field you're working in, about a second and a half behind your voice.
+- 🌍 **Translate.** Speak one language, get text in another. Your own words appear as you speak; the translation replaces them when you let go.
+- 🔒 **Private.** Everything runs on your Mac. No account, no API key, no cloud. Nothing you say leaves it.
+- 🪶 **Light.** 0.8 GB to install for dictation in every language. The 2.5 GB translation model is fetched the first time you use Translate.
 
 ---
 

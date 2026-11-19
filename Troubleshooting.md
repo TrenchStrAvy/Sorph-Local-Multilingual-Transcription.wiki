@@ -1,5 +1,3 @@
-# 🛠️ Troubleshooting
-
 > 📄 **First stop:** the log at `~/Library/Logs/local-flow.log`. Every dictation, language switch and warning is in it.
 
 <details>

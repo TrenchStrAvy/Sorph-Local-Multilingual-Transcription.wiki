@@ -1,5 +1,3 @@
-# ⌨️ Keys and Shortcuts
-
 Everything happens while you hold **one key**: <kbd>Right ⌥ Option</kbd>.
 
 | Keys | What happens |

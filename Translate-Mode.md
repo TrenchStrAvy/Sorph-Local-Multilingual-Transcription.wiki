@@ -1,5 +1,3 @@
-# 🌍 Translate Mode
-
 Speak one language, get text in another. **Any of the 99 spoken languages into any other**, plus 16 that can only be written (Irish, Zulu, Xhosa, Igbo, …).
 
 <picture>

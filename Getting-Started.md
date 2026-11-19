@@ -1,5 +1,3 @@
-# 🚀 Getting Started
-
 > **Needs:** macOS 13 or later (13.3 for Translate), Python 3.10 or later. Works on Intel and Apple Silicon.
 
 ## 1. Install
